@@ -162,7 +162,7 @@
         
         try {
             await fetch(SCRIPT_URL + query, { mode: 'no-cors' });
-            setTimeout(fetchBookings, 2000); // تحديث صامت بعد ثانيتين
+            setTimeout(fetchBookings, 1000); // تحديث صامت بعد ثانية
         } catch (e) { console.error("فشل الإرسال"); }
     }
 
